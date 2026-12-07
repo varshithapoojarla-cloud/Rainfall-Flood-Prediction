@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+prediction_history.csv
+.streamlit/secrets.toml
